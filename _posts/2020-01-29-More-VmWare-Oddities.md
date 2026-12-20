@@ -1,3 +1,8 @@
+---
+layout: post
+title: "More VmWare Oddities"
+---
+<!-- 2026-12-20 • Added explicit Jekyll metadata and reviewed public attribution. -->
 Cannot cut and paste into ESXI virtual machines.  Aieee!  Try typing a 100 character command!  Certainly not an issue that only I am having and judging by the questions [here](https://www.google.com/search?q=vmware+esxi+cut+and+paste) this has been an issue for years since VMWare changed it from allowed by default to disabled due to security reasons.
 
 I followed the usual recommendations and added two parameters to the virtual machine configuration

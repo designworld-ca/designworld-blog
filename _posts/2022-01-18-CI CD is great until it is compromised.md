@@ -1,4 +1,8 @@
-## Automated CI/CD is great until...it's compromised
+---
+layout: post
+title: "Automated CI/CD is great until...it's compromised"
+---
+<!-- 2026-12-20 • Added explicit Jekyll metadata and reviewed public attribution. -->
 [Great article](https://research.nccgroup.com/2022/01/13/10-real-world-stories-of-how-weve-compromised-ci-cd-pipelines/) with ten real world examples. Keeping your build environment secure means reviewing:
 - Default configurations
 - Over permissive permissions and roles

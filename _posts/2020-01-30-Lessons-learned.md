@@ -1,3 +1,8 @@
+---
+layout: post
+title: "Lessons learned"
+---
+<!-- 2026-12-20 • Added explicit Jekyll metadata and reviewed public attribution. -->
 Great post from Andrey Sitnik about lessons learned from the [Soviet Space program](https://evilmartians.com/chronicles/what-i-learned-as-a-developer-from-accidents-in-space).
 
 Short form is
@@ -9,4 +14,4 @@ Short form is
  
  > No professional DBA should be using a GUI for anything, if there is a possibility to script that action.
  
- Onwards to automated deployments!  
+ Onwards to automated deployments!
