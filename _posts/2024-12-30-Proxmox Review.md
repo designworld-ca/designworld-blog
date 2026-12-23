@@ -1,5 +1,8 @@
-# Why didn't I do this sooner?
-
+---
+layout: post
+title: "Why didn't I do this sooner?"
+---
+<!-- 2026-12-20 • Added explicit Jekyll metadata and reviewed public attribution. -->
 Having used VmWare's Esxi for so many years that my version went out of support I needed to upgrade or migrate.  
 Broadcom's purchase of VmWare and the ensuing license kerfuffle made migration an easy choice.
 
@@ -21,4 +24,4 @@ There are curious features:
 Proxmox does not support the ova format which is extremely common.  Okay, fine.  Proxmox will only let you upload files if the iso type.  So, if you want to import an ova you have to give it an iso extension then rename and go command line to work with it.  Odd!
 
 
-Tags: [virtualization] [linux] 
+Tags: [virtualization] [linux]

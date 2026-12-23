@@ -1,5 +1,10 @@
-## NET::ERR_CERT_INVALID Chrome: what?
-
+---
+layout: post
+title: "NET::ERR_CERT_INVALID Chrome: what?"
+categories: [wtf]
+tags: [networking]
+---
+<!-- 2026-12-20 • Added explicit Jekyll metadata and reviewed public attribution. -->
 # Ever see this after messing around with self signed certificates on your network?
 
     > Google Chrome uses encryption to protect your information. When Google Chrome tried to connect to ###.###.### this time, 
@@ -18,7 +23,3 @@ Put your cursor on the page, not the browser bar and....
 type the word “thisisunsafe” in one line
 
 That is so crazy and hard to find..why...why...why?
-
-categories: [wtf]
-
-tags: [networking]

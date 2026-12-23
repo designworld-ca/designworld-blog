@@ -1,3 +1,4 @@
+# 2026-12-20 • Use the site byline and keep personal contact details out of posts.
 # Welcome to Jekyll!
 #
 # This config file is meant for settings that affect your whole blog.
@@ -9,7 +10,7 @@
 title: It's not the technology, people are the solution
 description: Notes and thoughts about enterprise information technology.
 github_username: designworld-ca
-author: Kevin LaRoche
+author: DesignWorld
 
 # Email and twitter are optional:
 email: blogger at designworld.ca
